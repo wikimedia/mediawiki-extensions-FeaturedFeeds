@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"GatoSelvadego"
+			"GatoSelvadego",
+			"Vajotwo"
 		]
 	},
 	"ffeed-desc": "Xonta i feed de syndication pa' i contegnui consejai dal wiki",
@@ -41,5 +42,9 @@
 	"ffeed-featuredtexts-title": "Feed {{SITENAME}}: testi consejai",
 	"ffeed-featuredtexts-short-title": "Testi consejai",
 	"ffeed-featuredtexts-desc": "I mejo testi oferti da {{SITENAME}}",
-	"ffeed-featuredtexts-entry": "Testo consejà {{SITENAME}} del {{LOCALDAY}} {{LOCALMONTHNAME}}"
+	"ffeed-featuredtexts-entry": "Testo consejà {{SITENAME}} del {{LOCALDAY}} {{LOCALMONTHNAME}}",
+	"ffeed-wotd-title": "Paroła del dì del Wisionario",
+	"ffeed-wotd-short-title": "Paroła del dì",
+	"ffeed-wotd-desc": "Paroła del dì de {{SITENAME}}",
+	"ffeed-wotd-entry": "Paroła del dì par el {{CURRENTDAY}} de {{CURRENTMONTHNAME}}"
 }
