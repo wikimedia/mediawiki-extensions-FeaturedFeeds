@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-featuredfeed-summary": "El restituise un feed de contegnui in evidensa.",
+	"apihelp-featuredfeed-param-feedformat": "Formato del feed.",
+	"apihelp-featuredfeed-param-feed": "Nome del feed.",
+	"apihelp-featuredfeed-param-language": "Còdaze de łengua del feed. Ignorà da serti feed.",
+	"apihelp-featuredfeed-example-1": "Recùpara el feed \"$1\""
+}
