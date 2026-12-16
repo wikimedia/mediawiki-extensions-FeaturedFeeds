@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
+			"Dj",
 			"Tacsipacsi"
 		]
 	},
+	"apihelp-featuredfeed-summary": "Visszaadja a kiemelt tartalmak hírcsatornáját.",
 	"apihelp-featuredfeed-param-feedformat": "A hírcsatorna formátuma.",
 	"apihelp-featuredfeed-param-feed": "A hírcsatorna neve.",
 	"apihelp-featuredfeed-param-language": "A hírcsatorna nyelvkódja. Bizonyos hírcsatornák figyelmen kívül hagyják.",
