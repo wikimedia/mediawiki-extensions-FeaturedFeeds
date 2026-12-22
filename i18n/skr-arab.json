@@ -1,17 +1,50 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"ffeed-desc": "وکی دے نمایاں مواد دیاں سنڈیکیشن فیڈاں پائیندا ہے",
+	"ffeed-no-feed": "فیڈ نئیں ݙتی ڳئی۔",
+	"ffeed-feed-not-found": "فیڈ $1 نئیں لبھی۔",
+	"ffeed-entry-not-found": "$1 کیتے فیڈ اندراج نئیں لبھا۔",
+	"ffeed-sidebar-section": "نمایاں مواد فیڈاں",
+	"ffeed-invalid-timestamp": "غلط فیڈ ویلہ مہر۔",
+	"ffeed-featured-title": "{{SITENAME}} نمایاں مضمون فیڈ",
 	"ffeed-featured-short-title": "فيچرڈ مضامین",
+	"ffeed-featured-desc": "بہترین مضمون جیہڑے {{SITENAME}} کول ہن",
+	"ffeed-featured-entry": "{{LOCALMONTHNAME}} {{LOCALDAY}} {{SITENAME}} نمایاں مضمون",
+	"ffeed-good-title": "{{SITENAME}} چنگے مضمون فیڈ",
 	"ffeed-good-short-title": "چنگے مضمون",
+	"ffeed-good-desc": "چنگے مضمون جیہڑے {{SITENAME}} کول ہن",
+	"ffeed-good-entry": "{{LOCALMONTHNAME}} {{LOCALDAY}} {{SITENAME}} چنگا مضمون",
+	"ffeed-onthisday-title": "{{SITENAME}} \"ایں ݙینہ...\" فیڈ",
 	"ffeed-onthisday-short-title": "ایں ݙینہ کوں۔۔۔",
+	"ffeed-onthisday-desc": "ایں ݙینہ تاریخی واقعات",
+	"ffeed-onthisday-entry": "ایں ݙینہ: {{LOCALMONTHNAME}} {{LOCALDAY}}",
+	"ffeed-dyk-title": "{{SITENAME}} \"کیا تساں ڄاݨدے او؟\" فیڈ",
 	"ffeed-dyk-short-title": "بھلا تساں ڄاݨدے ہو؟",
+	"ffeed-dyk-desc": "{{SITENAME}} دے نویں ترین مواد توں",
+	"ffeed-dyk-entry": "کیا تساں ڄاݨدے او؟: {{LOCALMONTHNAME}} {{LOCALDAY}}",
+	"ffeed-motd-title": "{{SITENAME}} ݙینہ دا میڈیا فیڈ",
 	"ffeed-motd-short-title": "اڄ دا میڈیا",
+	"ffeed-motd-desc": "{{SITENAME}} تے کجھ بہترین میڈیا",
+	"ffeed-motd-entry": "{{LOCALMONTHNAME}} {{LOCALDAY}} کیتے {{SITENAME}} ݙینہ دا میڈیا",
+	"ffeed-potd-title": "{{SITENAME}} ݙینہ دی تصویر فیڈ",
 	"ffeed-potd-short-title": "اڄ دی تصویر",
+	"ffeed-potd-desc": "{{SITENAME}} تے کجھ بہترین تصویراں",
+	"ffeed-potd-entry": "{{LOCALMONTHNAME}} {{LOCALDAY}} کیتے {{SITENAME}} ݙینہ دی تصویر",
+	"ffeed-qotd-title": "{{SITENAME}} ݙینہ دا قول فیڈ",
 	"ffeed-qotd-short-title": "اڄ دا قول",
+	"ffeed-qotd-desc": "{{SITENAME}} تے کجھ بہترین قول",
+	"ffeed-qotd-entry": "{{LOCALMONTHNAME}} {{LOCALDAY}} کیتے {{SITENAME}} ݙینہ دا قول",
+	"ffeed-featuredtexts-title": "{{SITENAME}} نمایاں متن فیڈ",
 	"ffeed-featuredtexts-short-title": "خاص خوبیاں آلے متن، لکھت",
+	"ffeed-featuredtexts-desc": "بہترین متن جیہڑے {{SITENAME}} کول ہن",
+	"ffeed-featuredtexts-entry": "{{LOCALMONTHNAME}} {{LOCALDAY}} {{SITENAME}} نمایاں متن",
+	"ffeed-wotd-title": "وکشینری ݙینہ دا لفظ",
 	"ffeed-wotd-short-title": "اڄ دا لفظ",
-	"ffeed-wotd-desc": "{{SITENAME}}اڄ دا لفظ"
+	"ffeed-wotd-desc": "{{SITENAME}}اڄ دا لفظ",
+	"ffeed-wotd-entry": "{{CURRENTMONTHNAME}} {{CURRENTDAY}} کیتے ݙینہ دا لفظ"
 }
