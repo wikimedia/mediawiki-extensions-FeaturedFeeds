@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-featuredfeed-summary": "ہک نمایاں مواد فیڈ واپس کریندے۔",
+	"apihelp-featuredfeed-param-feedformat": "فیڈ دی شکل۔",
+	"apihelp-featuredfeed-param-feed": "فیڈ ناں۔",
+	"apihelp-featuredfeed-param-language": "فیڈ زبان کوڈ۔ کجھ فیڈز نظر انداز کریندیاں ہن۔",
+	"apihelp-featuredfeed-example-1": "فیڈ \"$1\" گھنو"
+}
